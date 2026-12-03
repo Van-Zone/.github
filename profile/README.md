@@ -1,9 +1,3 @@
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Van-Zone/.github/main/profile/logo.png" width="140" alt="Van Zone">
-
-</div>
-
 # Van Zone
 
 自己用的项目，能开源的部分都开源在这里。三摊东西：机器人、API、游戏。
